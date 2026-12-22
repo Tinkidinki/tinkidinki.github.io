@@ -3,10 +3,7 @@ layout: post
 usemathjax: true
 tags: [all-posts]
 title: "Catching General Objects with a Dexterous Hand"
-author: "Mahathi Vempati"
 ---
-
-Mahathi Vempati
 
 ## 1 Introduction
 
