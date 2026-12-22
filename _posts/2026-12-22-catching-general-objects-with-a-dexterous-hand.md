@@ -151,7 +151,7 @@ We note that these are extremely different settings with different types of data
 
 ## 5 Conclusion
 
-In this article, I reviewed the paper *Catch It All!* and discussed connections with two other works. I gave three main steps to test: (1) whether a simpler baseline that only has a claw action could achieve similar performance, (2) whether a more structured exploration as in *EigenDEXplore* could improve performance, and (3) whether adopting an RMA-style training pipeline could help the student policy maintain the performance of the teacher policy. On the more ambitious side: how difficult is catching when the humanoid itself is in motion? Can such a thing be done in the academic setting?
+In this article, I reviewed the paper *Catch It All!* and discussed connections with two other works. I gave three main experiments to test: (1) whether a simpler baseline that only has a claw action could achieve similar performance, (2) whether a more structured exploration as in *EigenDEXplore* could improve performance, and (3) whether adopting an RMA-style training pipeline could help the student policy maintain the performance of the teacher policy. On the more ambitious side: how difficult is catching when the humanoid itself is in motion? Can such a thing be done in the academic setting?
 
 I enjoyed reading all these papers both because of the key ideas contained in them and their full stack approach—all these papers did simulations but also showed demonstrations in real. I would enjoy working on such projects that include a hardware component.
 
