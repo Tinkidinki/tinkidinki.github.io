@@ -31,8 +31,8 @@ github_username:  jekyll
 header_pages:
   - blog.md
   - resources.md
-  - timeline.md
-
+  # - timeline.md
+exclude: [timeline.md]
 # Removed the projects page
 
 # Comments
