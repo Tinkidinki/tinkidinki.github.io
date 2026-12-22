@@ -3,6 +3,7 @@ layout: post
 usemathjax: true
 tags: [all-posts]
 title: "Catching General Objects with a Dexterous Hand"
+excerpt: "I am interested in robotics for two reasons. First, the pure amusement of watching robots and second, the large-scale real-world applications that they make possible. For instance: cleaning entire cities, drone deliveries, and practicing sports against humanoid robots."
 ---
 
 ## 1 Introduction
