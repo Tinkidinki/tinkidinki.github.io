@@ -31,7 +31,7 @@ The specific hardware on which the policy is deployed:
 2. Camera: Zed2i stereo camera
 3. Hand: House of Dextra dexterous hand [\[5\]](#ref-fay2026houseofdextra)
 
-<figure markdown="1" id="fig:house-of-dextra" style="text-align:center;">
+<figure markdown="1" id="fig:house-of-dextra" style="text-align:center; margin:1.5em 0;">
 
 <img src="/assets/catching-general-objects/house-of-dextra-hand.png" alt="House of Dextra five-finger variant. Source: House of Dextra Build Guide." style="width:32%; height:auto;">
 
@@ -39,7 +39,7 @@ The specific hardware on which the policy is deployed:
 
 </figure>
 
-<figure markdown="1" id="fig:catch-it-all-overview" style="text-align:center;">
+<figure markdown="1" id="fig:catch-it-all-overview" style="text-align:center; margin:1.5em 0;">
 
 <img src="/assets/catching-general-objects/catch-it-all-overview.png" alt="Overview from Catch It All (Shukla et al., 2026)." style="width:100%; height:auto;">
 
@@ -47,7 +47,7 @@ The specific hardware on which the policy is deployed:
 
 </figure>
 
-<figure markdown="1" id="tab:catch-it-all-evaluations" style="text-align:center;">
+<figure markdown="1" id="tab:catch-it-all-evaluations" style="text-align:center; margin:1.5em 0;">
 
 <figcaption markdown="span">**Table 1:** Sim and sim-to-sim evaluations. Success rate (%) of all policy types, 95% CIs. Highest success rate per column is bolded; second-highest is underlined; our method is highlighted blue. From Catch It All (Shukla et al., 2026).</figcaption>
 
@@ -55,7 +55,7 @@ The specific hardware on which the policy is deployed:
 
 </figure>
 
-<figure markdown="1" id="tab:catch-it-all-real-world" style="text-align:center;">
+<figure markdown="1" id="tab:catch-it-all-real-world" style="text-align:center; margin:1.5em 0;">
 
 <figcaption markdown="span">**Table 2:** Real-world evaluations. Underhand and overhand catch success rate (%). From Table III of Catch It All (Shukla et al., 2026).</figcaption>
 
@@ -84,10 +84,12 @@ The student policy, shown in Stage 2 of [Figure 3](#fig:catch-it-all-method), is
 This work is an excellent first step towards humanoid catching dynamic objects, but both has several limitations and inspires various extensions for future work. 
 
 1. Can the success rate achieved by this policy be achieved by a much simpler baseline? For instance, particularly with the House of Dextra hand ([Figure 1](#fig:house-of-dextra)) that has relatively symmetric fingers, it is natural to ask whether a simple clawing motion would always catch objects thrown towards it, without the need for a finger policy. Thus, one may design a policy that need only predict the 6 degrees of freedom for the wrist position, a variable for when to claw, and a variable for how much to claw. This policy would only output $$8$$ values rather than the current $$26$$ ($$20$$ for hand DOFs and $$6$$ for wrist DOFs). It may be simpler to train a policy in this low-dimensional space, and would be good to verify whether such a policy would also achieve the $$\approx 40\%$$ success rate for catching achieved in real by *Catch It All!*. Moreover a limitation already mentioned in the paper is that success rates even in sim drop by $$20 \%$$ for long-axis objects, making it even more pertinent to ask whether an always-clawing policy achieves the paper's results. If such an always-clawing policy does work to achieve the paper's results, then what are the cases where it would fail? It would then be important to test whether a new policy succeeds in those cases.
+
 2. A stand-out feature of all the videos of the experiment in real (<https://arth-shukla.github.io/catch-it-all/>) is that all the objects are thrown quite close to the robot hand if not directly at it. What would change if the objects were thrown further away? Does the policy fail, and if so, why?
+
 3. The extensions to this work are only limited by one's imagination. An obvious extension is objects being thrown at greater distances, a more diverse set of objects, or the humanoid catching objects while standing—this final scenario already mentioned as future work by the authors. One can also envision situations where the humanoid needs to run to catch objects (for instance, an ultimate frisbee type scenario would be particularly interesting both for testing humanoid dynamics and dexterous grip), juggling diverse objects, etc.
 
-<figure markdown="1" id="fig:catch-it-all-method" style="text-align:center;">
+<figure markdown="1" id="fig:catch-it-all-method" style="text-align:center; margin:1.5em 0;">
 
 <img src="/assets/catching-general-objects/catch-it-all-method.png" alt="Teacher-student training. From Figure 2 of Catch It All (Shukla et al., 2026)." style="width:100%; height:auto;">
 
@@ -115,7 +117,7 @@ How is this work related to *Catch It All!*? Well, at the moment *Catch It All!*
 
 The paper *RMA* by Kumar et al. (2021) [\[3\]](#ref-kumar2021rma) studies the problem of quadruped locomotion in varying terrains. The solution they obtain bears resemblance to the solution for catching objects in *Catch It All!*. 
 
-<figure markdown="1" id="fig:rma-pipeline" style="text-align:center;">
+<figure markdown="1" id="fig:rma-pipeline" style="text-align:center; margin:1.5em 0;">
 
 <img src="/assets/catching-general-objects/rma-figure2.png" alt="RMA&#x27;s training and deployment pipeline, with a base policy and an adaptation module that estimates environmental factors from recent states and actions. Reproduced from Figure 2 of Kumar et al. [3]." style="width:80%; height:auto;">
 
@@ -139,7 +141,7 @@ Can *Catch It All!* benefit from a training pipeline more similar to *RMA*? One 
 
 We note that these are extremely different settings with different types of data, so the RMA pipeline could also turn out to not be useful here. 
 
-<figure markdown="1" id="tab:rma-simulation-results" style="text-align:center;">
+<figure markdown="1" id="tab:rma-simulation-results" style="text-align:center; margin:1.5em 0;">
 
 <img src="/assets/catching-general-objects/rma-table2.png" alt="Simulation results comparing RMA with baseline methods and the expert policy. Reproduced from Table II of Kumar et al. [3]. Reference numbers within the table refer to the original paper." style="width:100%; height:auto;">
 
